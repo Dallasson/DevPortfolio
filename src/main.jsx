@@ -16,19 +16,48 @@ function CreatePortfolio() {
 
         <div className="media-div">
           <div className="sub-media-div">
-            <img src="./src/assets/fb.png" />
+            <img
+              src="./src/assets/fb.png"
+              onClick={() =>
+                window.open(
+                  "https://www.facebook.com/Fameandmoneybaby/",
+                  "_blank"
+                )
+              }
+            />
           </div>
           <div className="sub-media-div">
-            <img src="./src/assets/twitter.png" />
+            <img
+              src="./src/assets/twitter.png"
+              onClick={() => window.open("https://x.com/DNews50851", "_blank")}
+            />
           </div>
           <div className="sub-media-div">
-            <img src="./src/assets/insta.png" />
+            <img
+              src="./src/assets/insta.png"
+              onClick={() =>
+                window.open("https://www.instagram.com/", "_blank")
+              }
+            />
           </div>
           <div className="sub-media-div">
-            <img src="./src/assets/youtube.png" />
+            <img
+              src="./src/assets/youtube.png"
+              onClick={() =>
+                window.open(
+                  "https://studio.youtube.com/channel/UCZ3NEo8rccO-3JTxoIyNXeQ/videos",
+                  "_blank"
+                )
+              }
+            />
           </div>
           <div className="sub-media-div">
-            <img src="./src/assets/behance.png" />
+            <img
+              src="./src/assets/behance.png"
+              onClick={() =>
+                window.open("https://www.behance.net/Kajo1991", "_blank")
+              }
+            />
           </div>
         </div>
 
@@ -162,27 +191,33 @@ function CreatePortfolio() {
 
       <div className="div-two">
         <div className="div-two-top-panel">
-          <h1>I'm Taki Gastalli</h1>
-          <div className="front-end-div">
-            <h1 className="web-dev-label">Front-end</h1>
-            <h1>Developer</h1>
+
+          <div>
+            <h1>I'm Taki Gastalli</h1>
+            <div className="front-end-div">
+              <h1 className="web-dev-label">Front-end</h1>
+              <h1>Developer</h1>
+            </div>
+
+            <div className="hire-me-div">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <p>
+                Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+              </p>
+              <p>Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
+              <p>
+                Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed
+                augue.
+              </p>
+              <p>
+                Semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
+              </p>
+            </div>
+
+            <button className="hire-me-btn">Hire Me</button>
           </div>
 
-          <div className="hire-me-div">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-            <p>
-              Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
-            </p>
-            <p>Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
-            <p>
-              Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue.
-            </p>
-            <p>
-              Semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
-            </p>
-          </div>
-
-          <button className="hire-me-btn">Hire Me</button>
+          <img src="./src/assets/person.png" />
         </div>
 
         <div className="div-two-center-panel">
@@ -197,39 +232,39 @@ function CreatePortfolio() {
         <div className="div-three-card">
           <div className="sub-div-three-card">
             <img src="./src/assets/kotlin.png" />
-            <h4>Kotlin</h4>
+            <h2>Kotlin</h2>
             <h4>Mobile Development</h4>
           </div>
 
           <div className="sub-div-three-card">
             <img src="./src/assets/java.png" />
-            <h4>Java</h4>
+            <h2>Java</h2>
             <h4>Mobile Development</h4>
           </div>
 
           <div className="sub-div-three-card">
-            <img src="./src/assets/flutter.jpg" />
-            <h4>Dart</h4>
+            <img src="./src/assets/flutter.png" />
+            <h2>Dart</h2>
             <h4>Cross-Platform</h4>
           </div>
         </div>
 
         <div className="div-three-card">
           <div className="sub-div-three-card">
-            <img src="./src/assets/html.jpg" />
-            <h4>Html & Css</h4>
+            <img src="./src/assets/html.png" />
+            <h2>Html & Css</h2>
             <h4>Web Developement</h4>
           </div>
 
           <div className="sub-div-three-card">
-            <img src="./src/assets/javascript.jpg" />
-            <h4>Javascript</h4>
+            <img src="./src/assets/javascript.png" />
+            <h2>Javascript</h2>
             <h4>Web Developement</h4>
           </div>
 
           <div className="sub-div-three-card">
-            <img src="./src/assets/react.jpg" />
-            <h4>React</h4>
+            <img src="./src/assets/react.png" />
+            <h2>React</h2>
             <h4>Web Developement</h4>
           </div>
         </div>

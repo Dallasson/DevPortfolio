@@ -107,6 +107,9 @@ hr {
 
 .languages-div {
   margin-top: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  color: rgb(32, 31, 31);
 }
 
 .main-languages-div {
@@ -122,6 +125,12 @@ hr {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+}
+
+.sub-div-one-languages h4 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 400;
+  color: rgb(73, 69, 69);
 }
 
 .bar {
@@ -161,10 +170,18 @@ hr {
 
 .div-two-top-panel {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   background-color: rgb(255, 255, 255);
   padding: 50px;
   height: 32%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.div-two-top-panel img {
+  height: 400px;
+  width: 350px;
+  object-fit: cover;
 }
 
 .div-two h1 {
