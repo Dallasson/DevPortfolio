@@ -11,6 +11,7 @@ function CreatePortfolio() {
       <div className="div-one">
         <img src="./src/assets/img.png" />
         <h3 className="div-one-name-h3">Gastalli Taki Eddine</h3>
+        <h3 className="div-one-skill-h3">Mobile Developper</h3>
         <h3 className="div-one-skill-h3">Web Developper</h3>
 
         <div className="media-div">
@@ -18,19 +19,16 @@ function CreatePortfolio() {
             <img src="./src/assets/fb.png" />
           </div>
           <div className="sub-media-div">
-            <img src="./src/assets/fb.png" />
+            <img src="./src/assets/twitter.png" />
           </div>
           <div className="sub-media-div">
-            <img src="./src/assets/fb.png" />
+            <img src="./src/assets/insta.png" />
           </div>
           <div className="sub-media-div">
-            <img src="./src/assets/fb.png" />
+            <img src="./src/assets/youtube.png" />
           </div>
           <div className="sub-media-div">
-            <img src="./src/assets/fb.png" />
-          </div>
-          <div className="sub-media-div">
-            <img src="./src/assets/fb.png" />
+            <img src="./src/assets/behance.png" />
           </div>
         </div>
 
@@ -56,99 +54,108 @@ function CreatePortfolio() {
           <h4 className="div-one-info-two-h3">Tebessa</h4>
         </div>
 
-        <h4 className="languages-div">Languages</h4>
+        <hr />
 
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>English</h4>
-            <h4>100%</h4>
+        <div className="main-languages-div">
+          <h4 className="languages-div">Languages</h4>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>English</h4>
+              <h4>100%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "100%" }}></div>
+            </div>
           </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "100%" }}></div>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>Arabic</h4>
+              <h4>100%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "100%" }}></div>
+            </div>
+          </div>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>French</h4>
+              <h4>70%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "70%" }}></div>
+            </div>
+          </div>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>Spanish</h4>
+              <h4>40%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "40%" }}></div>
+            </div>
+          </div>
+        </div>
+        <hr />
+
+        <div className="main-languages-div">
+          <h4 className="languages-div">Skills</h4>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>Android</h4>
+              <h4>80%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "80%" }}></div>
+            </div>
+          </div>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>Flutter</h4>
+              <h4>60%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "60%" }}></div>
+            </div>
+          </div>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>Html</h4>
+              <h4>80%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "80%" }}></div>
+            </div>
+          </div>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>Javascript</h4>
+              <h4>50%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "50%" }}></div>
+            </div>
+          </div>
+
+          <div className="div-one-languages">
+            <div className="sub-div-one-languages">
+              <h4>React</h4>
+              <h4>40%</h4>
+            </div>
+            <div class="bar">
+              <div className="fill" style={{ width: "40%" }}></div>
+            </div>
           </div>
         </div>
 
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>Arabic</h4>
-            <h4>100%</h4>
-          </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "100%" }}></div>
-          </div>
-        </div>
-
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>French</h4>
-            <h4>70%</h4>
-          </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "70%" }}></div>
-          </div>
-        </div>
-
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>Spanish</h4>
-            <h4>40%</h4>
-          </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "40%" }}></div>
-          </div>
-        </div>
-
-        <h4 className="languages-div">Skills</h4>
-
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>Android</h4>
-            <h4>80%</h4>
-          </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "80%" }}></div>
-          </div>
-        </div>
-
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>Flutter</h4>
-            <h4>60%</h4>
-          </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "60%" }}></div>
-          </div>
-        </div>
-
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>Html</h4>
-            <h4>80%</h4>
-          </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "80%" }}></div>
-          </div>
-        </div>
-
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>Javascript</h4>
-            <h4>50%</h4>
-          </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "50%" }}></div>
-          </div>
-        </div>
-
-        <div className="div-one-languages">
-          <div className="sub-div-one-languages">
-            <h4>React</h4>
-            <h4>40%</h4>
-          </div>
-          <div class="bar">
-            <div className="fill" style={{ width: "40%" }}></div>
-          </div>
-        </div>
+        <hr />
 
         <button className="download-cv-btn">Download CV</button>
       </div>
@@ -187,54 +194,66 @@ function CreatePortfolio() {
           </h3>
         </div>
 
-          <div className="div-three-card">
-
+        <div className="div-three-card">
           <div className="sub-div-three-card">
             <img src="./src/assets/kotlin.png" />
             <h4>Kotlin</h4>
             <h4>Mobile Development</h4>
           </div>
 
-           <div className="sub-div-three-card">
+          <div className="sub-div-three-card">
             <img src="./src/assets/java.png" />
             <h4>Java</h4>
             <h4>Mobile Development</h4>
           </div>
 
-           <div className="sub-div-three-card">
+          <div className="sub-div-three-card">
             <img src="./src/assets/flutter.jpg" />
             <h4>Dart</h4>
             <h4>Cross-Platform</h4>
           </div>
-
         </div>
 
-         <div className="div-three-card">
-
+        <div className="div-three-card">
           <div className="sub-div-three-card">
             <img src="./src/assets/html.jpg" />
             <h4>Html & Css</h4>
             <h4>Web Developement</h4>
           </div>
 
-           <div className="sub-div-three-card">
+          <div className="sub-div-three-card">
             <img src="./src/assets/javascript.jpg" />
             <h4>Javascript</h4>
             <h4>Web Developement</h4>
           </div>
 
-           <div className="sub-div-three-card">
+          <div className="sub-div-three-card">
             <img src="./src/assets/react.jpg" />
             <h4>React</h4>
             <h4>Web Developement</h4>
           </div>
-
         </div>
       </div>
 
       <div className="div-three">
-      
-      
+        <div className="sub-div-three">
+          <div className="div-three">
+            <div className="sub-div-three">
+              <div className="img-div">
+                <img src="./src/assets/contact.png" />
+              </div>
+              <div className="img-div">
+                <img src="./src/assets/about.png" />
+              </div>
+              <div className="img-div">
+                <img src="./src/assets/contact.png" />
+              </div>
+              <div className="img-div">
+                <img src="./src/assets/about.png" />
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
